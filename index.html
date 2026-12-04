@@ -373,9 +373,9 @@
     <p class="hero-eyebrow">Computer Science · ML/RL Engineering</p>
     <h1 class="hero-name">Shuaib Mahmud Niloy</h1>
     <p class="hero-sub">
-      CS undergrad from North South University, Dhaka. I build data pipelines, 
-      experiment with machine learning, reinforcement learning and work on research projects at the 
-      intersection of NLP, machine learning and reinforcement learning.
+      Computer Science graduate from North South University, Dhaka. I work on research at the
+      intersection of NLP, machine learning and reinforcement learning, from token-efficient LLM
+      reasoning in Bangla to multi-objective RL agents with natural-language interfaces.
     </p>
     <div class="hero-links">
       <!-- ✏️ Replace href values below with your actual URLs -->
@@ -414,20 +414,19 @@
       <div class="about-bio">
         <!-- ✏️ Edit this bio to match your own voice -->
         <p>
-          I'm a CS undergrad at North South University interested in 
-          data engineering, NLP, reinforcement learning and applied machine learning. My work spans 
-          from building token optimization for llm models to training RL agents 
-          across multi-environment setups.
+          I'm a Computer Science graduate from North South University interested in
+          NLP, reinforcement learning and applied machine learning. My work spans
+          token optimization for LLM reasoning in Bangla and multi-objective RL agents
+          that explain their decisions in plain language.
         </p>
         <p>
           I care about turning messy, real-world data into something usable 
           whether that's a clean dataset, a working model, or a paper. I'm currently
-          looking for data analyst and ai engineering roles where I can grow 
-          toward larger-scale systems.
+          looking for MSc research positions starting in 2027, as well as AI engineering roles.
         </p>
         <p>
-          Outside coursework I'm working on research on NLP prompting strategies 
-          and multi objective reinforcement learning agent.
+          I've worked as a research assistant at North South University on NLP prompting strategies
+          and multi-objective reinforcement learning agents.
         </p>
       </div>
 
@@ -450,7 +449,7 @@
         </div>
         <div class="meta-block">
           <div class="meta-label">Looking for</div>
-          <div class="meta-value">Data Analyst / AI Engineering roles</div>
+          <div class="meta-value">MSc research positions (2027) · AI Engineering roles</div>
         </div>
       </div>
     </div>
@@ -466,7 +465,7 @@
             <span class="tag">SQL</span>
             <span class="tag">C++</span>
             <span class="tag">JavaScript</span>
-            <span class="tag">Fortan</span>
+            <span class="tag">Fortran</span>
 
           </div>
         </div>
@@ -514,7 +513,7 @@
       <!-- PROJECT 1: UMORDA -->
       <div class="project-card">
         <div class="project-header">
-          <h3 class="project-title">UMORDA : Multi-Environment Reinforcement Learning Agent</h3>
+          <h3 class="project-title">UMORDA: Multi-Objective RL Decision Agent with an LLM Interface</h3>
           <div class="project-links">
             <!-- ✏️ Replace href with your actual GitHub repo URL -->
             <a class="icon-link" href="https://github.com/souravnewbee/Multi-Environment-RL-Agent" target="_blank">
@@ -526,22 +525,37 @@
         <span class="project-status status-active">Senior Design Project</span>
         <div class="project-desc">
           <p>
-            Universal Multi-Objective Reinforcement Learning Decision Agent a framework 
-            that trains a single RL agent capable of performing across multiple, distinct 
-            Gymnasium environments without environment-specific retraining.
+            A decision-support system in which reinforcement learning agents make the decisions and a
+            large language model only handles the conversation. A user describes their situation in plain
+            language; the LLM routes it to the right task, extracts the relevant state values, and explains
+            the agent's recommendation back to them.
           </p>
           <p>
-            The core challenge is generalizing policy learning across environments with 
-            different observation spaces, action spaces, and reward structures. The project 
-            also involves writing a research paper documenting the architecture and experimental results.
+            The decision layer covers Gymnasium environments in six domains (hospital, traffic, energy,
+            agriculture, finance and supply chain), from ER queues and pedestrian crossings to battery
+            management, pest control, budgeting and trading, some driven by real solar, grid-price, traffic,
+            stock and weather data. Each task has a tabular Q-learning agent trained under user-set weights
+            over competing objectives such as cost, performance and fairness, so the same task yields a family
+            of different policies. The language layer runs on the Groq API, grounds its explanations in a
+            per-task policy knowledge base (RAG), and uses a local MCP server to supply real date, time and
+            season context instead of guessing it.
+          </p>
+          <p>
+            Experiments measured each task's Pareto front with hypervolume across 10 training seeds and
+            bootstrap confidence intervals, and tested pest-control policies under changed environment
+            dynamics. A safety-shield ablation cut deferred urgent budget requests from about 60 per episode
+            to zero. On author-labelled test cases, the LLM routed 98.3% of 60 messages correctly and extracted
+            state values exactly in 96.7% of 30 cases; human rating of explanation faithfulness is in progress.
           </p>
         </div>
         <div class="tags">
           <span class="tag">Python</span>
-          <span class="tag">PyTorch</span>
           <span class="tag">Gymnasium</span>
-          <span class="tag">Reinforcement Learning</span>
-          <span class="tag">Research</span>
+          <span class="tag">Multi-Objective RL</span>
+          <span class="tag">Groq</span>
+          <span class="tag">RAG</span>
+          <span class="tag">MCP</span>
+          <span class="tag">Streamlit</span>
         </div>
       </div>
 
@@ -562,7 +576,6 @@
           <p>
             Implemented a full compiler pipeline (lexer, parser, AST, code generation) for the Kaleidoscope toy language using
             C++ and LLVM IR.
-               .
           </p>
         </div>
         <div class="tags">
@@ -604,39 +617,39 @@
       <!-- PROJECT 3: Bengali Prompting -->
       <div class="project-card">
         <div class="project-header">
-          <h3 class="project-title">Campus Marketplace & Delivery Task Manager</h3>
+          <h3 class="project-title">Campus Market</h3>
           <div class="project-links">
             <a class="icon-link" href="https://github.com/hashb001/Campus-Market" target="_blank">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
               GitHub
             </a>
-            <a class="icon-link" href="#" target="_blank">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
           </div>
         </div>
-        <span class="project-status status-research">Research / Experiment</span>
+        <span class="project-status status-complete">Completed</span>
         <div class="project-desc">
           <p>
-            Two full-stack web applications: a real-time campus marketplace with authentication and live chat, and a MERN
-            delivery task management system built as a final exam project.
+            A marketplace where North South University students buy, sell and exchange textbooks, hardware and
+            study notes. Posting is limited to verified students: sign-up only accepts an @northsouth.edu address,
+            confirmed with a six-digit code that is stored hashed, expires after fifteen minutes and allows five
+            attempts, and password resets work the same way.
           </p>
           <p>
-            Campus Marketplace: Node.js/Express, MongoDB Atlas, Socket.io, vanilla HTML/JS frontend with real-time
-            notifications
-          </p>
-          <p>
-            Delivery Task Manager: full MERN stack (MongoDB, Express, React, Node.js).
-            Worked through full build, debugging, and codebase architecture for both systems. Deployed on Netlify + Render.
+            Students list items for sale in taka or for exchange, search and filter listings, and mark items as
+            sold or traded, with new and edited listings appearing for everyone instantly through Socket.io.
+            Sellers' phone numbers are shown only to logged-in students, uploaded photos have their location data
+            stripped and are compressed to small WebP files with Sharp, and images are stored in MongoDB so they
+            survive redeploys. Passwords are hashed with bcrypt, sessions live in MongoDB, login and contact are
+            rate-limited, input is validated on the server and escaped against XSS, and admins get an inbox and
+            moderation controls. Deployed on Render, with email sent through Brevo.
           </p>
         </div>
         <div class="tags">
-          <span class="tag">Node JS</span>
+          <span class="tag">Node.js</span>
           <span class="tag">Express</span>
-          <span class="tag">Mongo DB</span>
+          <span class="tag">MongoDB Atlas</span>
           <span class="tag">Socket.IO</span>
-          <span class="tag">React</span>
+          <span class="tag">Sharp</span>
+          <span class="tag">bcrypt</span>
         </div>
       </div>
 
@@ -690,16 +703,21 @@
       <div class="paper-card">
         <h3 class="paper-title">
           <!-- ✏️ Replace with actual paper title -->
-          BADR: Budget-Aware Draft Reasoning for Bengali LLM Token Optimization
+          BADR: Budget-Aware Draft Reasoning, a Combined Token Optimization Framework for Bangla LLM Reasoning
         </h3>
         <p class="paper-meta">
-          <!-- ✏️ Replace with actual authors, venue, year -->
-          Shuaib et al. 2026
+          Shuaib Mahmud Niloy, Arafat Zaman Ratul · Directed Research, North South University (Supervisor: Dr. Safat Siddiqui) · 2026
         </p>
         <p class="paper-abstract">
-          <!-- ✏️ Replace with your actual abstract or summary -->
-          A Bengali LLM token optimisation framework combining TALE-EP, Chain of Draft, and ES-CoT techniques. Achieved 89.7% token reduction with only ~2.7% accuracy drop on Bengali math benchmarks. Identified follow-up directions including English cross-lingual comparison and Bangla token elasticity reversal.
-
+          A prompting framework that cuts the token cost of LLM reasoning in Bangla by combining three techniques
+          previously tested only separately and only in English: a self-estimated token budget (TALE-EP), brief
+          draft-style notes (Chain of Draft) and early stopping once confident (ES-CoT). Evaluated with Gemini Flash
+          on 150 Bangla math word problems from the NCTB Class 8 curriculum against five baselines, with paired
+          t-tests and McNemar's exact test. BADR was the cheapest method tested, averaging 29.5 tokens per answer,
+          89.7% fewer than chain-of-thought, at 93.3% accuracy versus 96.0%, a difference that was not statistically
+          significant (p = .39). At essentially the same length as the budget-only baseline, it recovered six
+          questions that baseline missed (p = .031). Next step: the same questions in English, to measure the
+          cross-lingual gap in token cost.
         </p>
         <div class="tags">
           <!-- ✏️ Add a link to the paper if you have one -->
@@ -721,18 +739,18 @@
         </p>
         <p class="paper-abstract">
           <!-- ✏️ Replace with your actual abstract -->
-          An architecture and experimental evaluation of multi-objective RL agent trained 
-          to operate across multiple, structurally distinct environments. 
-          The paper proposes a unified policy framework and evaluates performance 
-          against environment-specific baselines, examining transfer learning and 
-          generalization in the context of multi-objective decision making.
+          A decision-support architecture that separates deciding from explaining: preference-weighted tabular
+          Q-learning agents make decisions across six domains, while an LLM layer handles routing, state extraction
+          and retrieval-grounded explanation. The paper evaluates the quality of each task's policy set with
+          hypervolume over 10 training seeds, robustness of pest-control policies under changed dynamics, a
+          safety-shield ablation, and the LLM components on author-labelled routing and extraction cases.
         </p>
         <div class="tags">
           <span class="tag">Reinforcement Learning</span>
-          <span class="tag">Multi-Environment</span>
-          <span class="tag">PyTorch</span>
+          <span class="tag">Multi-Objective</span>
           <span class="tag">Gymnasium</span>
-          <span class="tag">Transfer Learning</span>
+          <span class="tag">LLMs</span>
+          <span class="tag">Explainability</span>
         </div>
       </div>
 
@@ -745,7 +763,7 @@
   <div class="wrap">
     <p class="section-label">Contact</p>
     <p style="font-size:0.95rem; color:var(--text); margin-bottom:28px; max-width:520px;">
-      Open to data analyst, ai engineering, and research assistant roles. 
+      Open to MSc research positions, AI engineering and research assistant roles. 
       Feel free to reach out.
     </p>
     <div class="contact-grid">
